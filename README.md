@@ -4,9 +4,6 @@ A complete Guidance, Navigation & Control (GNC) architecture for
 spacecraft proximity operations (tracking, rendezvous, and docking),
 built on the **dual-quaternion** (DQ) representation of SE(3).
 
-Intended for use as a simulation and visualisation platform supporting a
-PhD dissertation in Aerospace Engineering.
-
 ---
 
 ## Scientific framework
